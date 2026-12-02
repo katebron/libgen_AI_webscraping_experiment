@@ -34,6 +34,8 @@ MIN_TEXT_CHARS = 800
 MIN_PDF_CHARS_PER_PAGE = 50
 
 SOURCES = [
+     {"name": "American University",
+      "url": "https://www.american.edu/policies/au-community/upload/records-retention-and-disposal-schedule.pdf"},
     {"name": "UC Office of the President",
      "url": "https://recordsretention.ucop.edu/"},
     {"name": "Google Doc (add institution name)",
